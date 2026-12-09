@@ -2,6 +2,10 @@
 
 The skill follows semantic versioning. A major version changes a rule an agent would follow differently; a minor version adds guidance; a patch fixes wording, links or examples. The version and the "last checked" date live at the bottom of `skills/vue-enterprise/SKILL.md`.
 
+## Unreleased
+
+- **Checks:** dependencies updated to their latest releases (Vue 3.5.47, vue-tsc 3.4.1, Vue Router 5.6.1, Pinia 4.1.0, VueUse 15.1.0, Vitest 5.1.2, Vite 8.4.2, ESLint 10.16.0, jsdom 31). TypeScript stays on 6.0 and Pinia Colada on 1.4: Vue Router 5.6.1 declares `@pinia/colada@^1.4.9` as a peer. `typescript.md` names the versions its snippets are checked against.
+
 ## 1.1.0 — 2026-09-30
 
 New review and performance guidance, layout-specific always-on rules, and a smaller skill to load. Includes the token reductions prepared as 1.0.2, which was never released.

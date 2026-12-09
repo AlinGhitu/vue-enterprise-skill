@@ -1,6 +1,6 @@
 # TypeScript
 
-Every snippet here type-checks under `vue-tsc` 3.3 with `strictTemplates` against Vue 3.5.43.
+Every snippet here type-checks under `vue-tsc` 3.4 with `strictTemplates` against Vue 3.5.47.
 
 ## Typing components
 
