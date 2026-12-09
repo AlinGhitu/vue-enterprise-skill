@@ -1,5 +1,7 @@
 # vue-enterprise
 
+![vue-enterprise-skill: teaches AI coding agents the conventions of large, long-lived Vue 3 + TypeScript apps](.github/social-preview.png)
+
 An [Agent Skill](https://agentskills.io) with conventions for large, long-lived Vue 3 + TypeScript apps, Nuxt included. It covers Composition API, Pinia, Pinia Colada, Vue Router, Vitest and Playwright. It works in Claude Code and in GitHub Copilot (VS Code agent mode, Copilot CLI, and the Copilot cloud agent).
 
 Every rule is checked against the official Vue, Pinia, Pinia Colada, Vue Router and Vue Test Utils docs, then tested against community practice and open-source Vue apps. Where sources disagree, the reference files mark the choice with ⚖ and give the reason. CI compiles, lints and runs the skill's code examples on every change, using the skill's own TypeScript and ESLint settings. Releases are listed in [CHANGELOG.md](CHANGELOG.md).
@@ -89,12 +91,16 @@ skills/vue-enterprise/
 ├── references/              detailed guidance, loaded on demand
 └── assets/                  vue.instructions.md (always-on rules) and variants/ with narrower applyTo
 checks/                      CI project that validates the skill and its examples
-evals/                       setup script and manual prompts to check agent behaviour per tool
+evals/                       setup script, manual prompts to check agent behaviour per tool, and comparison-2026-11/ (skill vs no skill results)
 ```
 
 ## Contributing
 
-See [AGENTS.md](AGENTS.md) for editing rules, running the checks and releasing.
+Bug reports, eval runs and fixes are welcome. Start with [CONTRIBUTING.md](CONTRIBUTING.md); the full editing rules, which agents read too, are in [AGENTS.md](AGENTS.md). Everyone taking part follows the [Code of Conduct](CODE_OF_CONDUCT.md).
+
+## Security
+
+If a rule or example would lead an agent to write vulnerable code, report it privately as described in [SECURITY.md](SECURITY.md).
 
 ## License
 
